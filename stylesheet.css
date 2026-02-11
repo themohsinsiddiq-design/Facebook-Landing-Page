@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    background-color: #f0f2f5;
+}
+
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 20px;
+}
+
+.fb{
+    width: 500px;
+    margin-bottom: 133px;
+    margin-left: -10px;
+}
+
+.fbh{
+    color: #3c4ffa;
+    font-size: 64px;
+    margin-bottom: 10px;
+}
+
+.fbl{
+    font-size: 30px;
+    color: rgb(41, 38, 38);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.loginform{
+    width: 400px;
+    margin-bottom: 20px;
+}
+
+form{
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+form input{
+    padding: 17px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #d5d8db;
+    font-size: 20px;
+}
+
+form input:focus{
+    outline: none;
+    border: 1px solid #3c4ffa;
+}
+
+.loginb{
+    background-color: #4758f7;
+    color: white;
+    font-size: 23px;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.loginb:hover{
+    background-color: #166fe5;
+}
+
+.forgot{
+    text-align: center;
+    margin: 15px 0;
+    text-decoration: none;
+    color: #1877f2;
+    font-size: 14px;
+}
+
+hr{
+    margin: 15px 0;
+    border: none;
+    border-top: 1px solid #dddfe2;
+}
+
+.ca{
+    background-color: #41bd28;
+    color: white;
+    font-size: 18px;
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 176px;
+    margin-left: 90px;
+    margin-top: 12px;
+}
+
+.ca:hover{
+    background-color: #30991b;
+}
+
+.lbl{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+
+@media (max-width: 1024px){
+    .container{
+        gap: 40px;
+    }
+
+    .fbh{
+        font-size: 48px;
+    }
+
+    .fbl{
+        font-size: 20px;
+    }
+}
+@media (max-width: 768px){
+
+    .container{
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .fb{
+        width: 100%;
+    }
+
+    .fbh{
+        font-size: 40px;
+    }
+
+    .fbl{
+        font-size: 18px;
+    }
+
+    .loginform{
+        width: 100%;
+        max-width: 400px;
+    }
+}
